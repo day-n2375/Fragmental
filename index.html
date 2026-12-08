@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fragmental. — 자기소개</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Cutive+Mono&family=IBM+Plex+Mono:wght@400;500&family=Nanum+Gothic+Coding&family=Nanum+Pen+Script&family=Nothing+You+Could+Do&family=Noto+Sans+KR:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="corner">
+    <p class="corner-r">Since 2006-04-07</p>
+  </header>
+
+  <!-- 커튼 구간 -->
+  <section class="curtain" id="top">
+    <div class="curtain-sticky">
+
+      <div class="behind">
+        <p class="behind-kicker">Chapter 00</p>
+        <h2 class="behind-title">I am made of<br />fragments.</h2>
+        <ol class="index">
+          <li><a href="#pieces"><span>01</span> Pieces</a></li>
+        </ol>
+      </div>
+
+      <div class="front" id="front">
+        <p class="hero-kicker">Final Collection</p>
+        <h1 class="hero-title">Fragmental.</h1>
+        <p class="hero-sub">Everything consists of pieces<br />even if I, Me, Myself</p>
+        <figure class="hero-pic hp1"><img src="images/hero-1.webp" alt="" /></figure>
+        <figure class="hero-pic hp2"><img src="images/hero-2.webp" alt="" /></figure>
+        <figure class="hero-pic hp3"><img src="images/hero-3.webp" alt="" /></figure>
+      </div>
+
+      <i class="seam" id="seam" aria-hidden="true"></i>
+      <svg class="edges" id="edges" aria-hidden="true">
+        <path id="edge-l" />
+        <path id="edge-r" />
+      </svg>
+
+    </div>
+  </section>
+
+  <main class="paper">
+    <!-- 01 PIECES -->
+    <section class="sec pieces" id="pieces">
+      <p class="sec-label">01 — Pieces</p>
+      <div class="glass-stage" id="glass-stage">
+        <canvas id="glass" aria-label="나를 이루는 조각들을 깨진 유리로 표현한 3D 장면"></canvas>
+        <p class="glass-title">모든 것의 기본.<br />내가 좋아하는 것과 만든 것의 모습들</p>
+        <ul class="sr-only" id="glass-doors"></ul>
+        <div class="glass-cap" id="glass-cap" aria-live="polite">
+          <span class="gc-no" id="gc-no">— / 06</span>
+          <p class="gc-name" id="gc-name">Reflection of a fragment</p>
+          <p class="gc-desc" id="gc-desc">조각으로 비춰지는 나를 구성하는 것들.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 조각의 방들 -->
+  <div class="rooms" id="rooms" hidden>
+    <div class="room-bar">
+      <button type="button" class="room-exit" id="room-exit">← 나가기</button>
+      <p class="room-no" id="room-no"></p>
+    </div>
+
+    <div class="room-track" id="room-track">
+
+      <!-- 01 영화 -->
+      <section class="room mv" id="room-movie" data-room="movie" tabindex="-1" aria-label="영화">
+        <header class="mv-head">
+          <p class="r-kicker" data-kicker></p>
+          <h2 class="r-title">Movie.</h2>
+          <p class="r-lead">불이 꺼지면 두 시간 동안<br />남의 인생을 빌려 산다.</p>
+        </header>
+        <div class="mv-stage">
+          <div class="mv-reel">
+            <i class="mv-line" aria-hidden="true"><b class="mv-fill"></b><span class="mv-tip"></span></i>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 음악 -->
+      <section class="room wr" id="room-music" data-room="music" tabindex="-1" aria-label="음악 — My Year in Sound">
+        <p class="wr-side wr-side-l">← → 키 또는 화면 좌우를 눌러 넘기기</p>
+        <p class="wr-side wr-side-r">길게 누르면 일시정지 · SPACE</p>
+        <div class="stage" aria-roledescription="스토리">
+          <div class="bars"></div>
+          <div class="top-meta">
+            <span class="who"></span>
+            <button class="pause" type="button" aria-label="일시정지">❚❚</button>
+          </div>
+          <div class="slides"></div>
+        </div>
+      </section>
+
+      <!-- 03 게임 -->
+      <section class="room gl" id="room-game" data-room="game" tabindex="-1" aria-label="게임 라이브러리">
+        <div class="gl-top">
+          <nav class="gl-tabs" aria-label="라이브러리 메뉴"><span class="on">라이브러리</span><span>최근 플레이</span><span>컬렉션</span></nav>
+        </div>
+        <div class="gl-body">
+          <aside class="gl-side">
+            <input class="gl-search" type="search" placeholder="이름으로 찾기" aria-label="게임 이름으로 찾기" />
+            <p class="gl-side-h">게임 <span class="gl-count"></span></p>
+            <ul class="gl-list"></ul>
+          </aside>
+          <div class="gl-main">
+            <section class="gl-home">
+              <h3 class="gl-h">최근 플레이한 게임</h3>
+              <div class="gl-recent"></div>
+              <h3 class="gl-h">모든 게임 <span class="gl-count"></span></h3>
+              <div class="gl-grid"></div>
+            </section>
+            <section class="gl-detail" hidden>
+              <button type="button" class="gl-back">← 라이브러리</button>
+              <div class="gl-d-in">
+                <h2 class="gl-d-name"></h2>
+                <p class="gl-d-label">총 플레이 시간</p>
+                <p class="gl-d-time"><b></b><span>시간</span></p>
+                <p class="gl-d-last"></p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 독서 -->
+      <section class="room" id="room-reading" data-room="reading" tabindex="-1" aria-label="독서">
+        <header class="r-cover">
+          <div class="r-text">
+            <p class="r-kicker" data-kicker></p>
+            <h2 class="r-title">Reading.</h2>
+            <p class="r-lead">누군가 접어 둔 페이지를 좋아한다.<br />나도 몰래 한 장 접어 둔다.</p>
+          </div>
+          <figure class="r-hero"><div class="shelf" aria-hidden="true"></div></figure>
+        </header>
+        <div class="r-block">
+          <p class="r-label">Bookshelf</p>
+          <ol class="r-list" id="reading-list"></ol>
+        </div>
+      </section>
+
+      <!-- 05 사진 -->
+      <section class="room cl" id="room-walk" data-room="walk" tabindex="-1" aria-label="산책 — On My Way Here">
+        <div class="scroller">
+          <div class="stage">
+            <canvas class="bg" aria-hidden="true"></canvas>
+            <svg class="links" aria-hidden="true">
+              <defs>
+                <marker id="cl-head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.4" />
+                </marker>
+              </defs>
+            </svg>
+            <h2 class="title">Some moments captured<br />on my way here</h2>
+            <p class="title-ko">여기까지 오는 길에 주운 장면들</p>
+            <p class="footnote">
+              <span class="star">*</span> Marked their positions and<br />the distance between them.
+              <small>각 장면의 위치와 그 사이의 거리를 표시했다.</small>
+            </p>
+          </div>
+        </div>
+        <div class="foot">
+          <p class="hint">사진을 끌어서 옮겨 보세요 · 클릭하면 크게 볼 수 있어요</p>
+          <button class="btn reset" type="button">RESET / 원래 위치</button>
+        </div>
+        <dialog class="viewer">
+          <button class="close" type="button" aria-label="닫기">×</button>
+          <figure>
+            <div class="viewer-img"></div>
+            <figcaption>
+              <p class="v-no"></p>
+              <h3 class="v-title"></h3>
+              <p class="v-desc"></p>
+              <p class="v-pos"></p>
+            </figcaption>
+          </figure>
+        </dialog>
+      </section>
+
+      <!-- 06 포트폴리오 -->
+      <section class="room" id="room-portfolio" data-room="portfolio" tabindex="-1" aria-label="포트폴리오">
+        <header class="r-cover">
+          <div class="r-text">
+            <p class="r-kicker" data-kicker></p>
+            <h2 class="r-title">Portfolio.</h2>
+            <p class="r-lead">흩어진 조각을 모아<br />직접 만들어 본 것들.</p>
+          </div>
+          <figure class="r-hero"><canvas data-paint="grid"></canvas></figure>
+        </header>
+        <div class="r-block">
+          <p class="r-label">Works</p>
+          <ol class="r-list">
+            <li><span class="r-n">01</span><span class="r-t">FEELD</span><span class="r-m">Collage · 2026</span><p class="r-d">자연을 직접 만질 수 있는 체험형 실감 미디어 프로젝트</p></li>
+            <li><span class="r-n">02</span><span class="r-t">The Bartender</span><span class="r-m">Game · 2026</span><p class="r-d">형사를 그만두고 바텐더로 일하는 주인공의 복수 느와르 추리 게임</p></li>
+            <li><span class="r-n">03</span><span class="r-t">Subject File</span><span class="r-m">Archive · 2026</span><p class="r-d">나를 기록 보관소의 파일처럼 정리한 아카이브 페이지.</p></li>
+            <li><span class="r-n">04</span><span class="r-t">Fragmental.</span><span class="r-m">One page · 2026</span><p class="r-d">지금 보고 있는 이 페이지. 커튼, 유리 조각, 조각의 방.</p></li>
+          </ol>
+        </div>
+        <div class="r-block r-quote">
+          <p class="r-label">Tools</p>
+          <blockquote>HTML · CSS · JavaScript · Figma</blockquote>
+          <p class="r-cite">— 자주 쓰는 도구</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/environments/RoomEnvironment.js"></script>
+  <script src="images/piece-images.js"></script>
+  <script src="paint.js"></script>
+  <script src="script.js"></script>
+  <script src="glass.js"></script>
+</body>
+</html>
