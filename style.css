@@ -365,12 +365,22 @@ html.in-room, html.in-room body { overflow: hidden; }
 .wr-side { position: absolute; top: 50%; translate: 0 -50%; font-family: var(--f-mono); font-size: 11px; letter-spacing: .06em; color: rgba(255,255,255,.75); mix-blend-mode: difference; writing-mode: vertical-rl; }
 .wr-side-l { left: 28px; rotate: 180deg; }
 .wr-side-r { right: 28px; }
+.wr-bgm { position: absolute; left: 28px; bottom: 28px; z-index: 5; width: 240px; font-family: var(--f-mono); color: #fff; }
+.wr-bgm-label { font-size: 11px; letter-spacing: .1em; margin-bottom: 6px; opacity: .85; mix-blend-mode: difference; }
+.wr-bgm-frame { aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #000; box-shadow: 0 14px 34px rgba(0,0,0,.45); }
+.wr-bgm-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.wr-bgm-note { height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 12px 14px; font-family: "Noto Sans KR", sans-serif; font-size: 12px; line-height: 1.5; color: #ddd; }
+.wr-bgm-note a { color: #c6f432; }
 
 .wr .stage { position: relative; --wr-h: calc(100dvh - 128px); width: min(100vw, calc(var(--wr-h) * 9 / 16)); height: min(var(--wr-h), calc(100vw * 16 / 9)); border-radius: 22px; overflow: hidden; box-shadow: 0 40px 100px rgba(0,0,0,.35); container-type: inline-size; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
 @media (max-width: 600px) {
   .wr { place-items: end center; }
   .wr .stage { width: 100vw; height: calc(100dvh - 60px); border-radius: 0; }
   .wr-side { display: none; }
+  .wr-bgm { left: 50%; top: 4px; bottom: auto; translate: -50% 0; width: 92px; }
+  .wr-bgm-label { display: none; }
+  .wr-bgm-note { font-size: 0; padding: 0; } .wr-bgm-note a { font-size: 10px; text-align: center; }
+  .wr-bgm-frame { border-radius: 6px; }
 }
 .wr .bars { position: absolute; z-index: 20; top: 2.6cqi; left: 3cqi; right: 3cqi; display: flex; gap: 1cqi; }
 .wr .bars span { flex: 1; height: 3px; border-radius: 2px; background: rgba(127,127,127,.35); overflow: hidden; }
